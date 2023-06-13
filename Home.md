@@ -1,5 +1,5 @@
-# ValU Consumer Finance
-ValU consumer finance is a simple and secure financing platform where your customers can do online purchases on short-term financing and repay the amount  based on specific installment plans at an interest rate offered by the financing company. For now, we have partnered with **ValU** in Egypt to offer consumer financing services.
+# WooCommerce Consumer Finance
+Woocommerce consumer finance is a simple and secure financing platform where your customers can do online purchases on short-term financing and repay the amount  based on specific installment plans at an interest rate offered by the financing company. For now, we have partnered with **ValU** in Egypt to offer consumer financing services.
 
 
 ## Before Starting
